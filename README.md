@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Ahilya Bondre 👋
 
-<!--
-**Ahilya-Bondre/Ahilya-Bondre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. Global Production Engineering student at TU Berlin (GPA 1.5)  
+3+ years of professional experience in mechanical engineering, CAD design and process optimization.
 
-Here are some ideas to get you started:
+## What I Work On
+- Python scripts for process automation and data analysis
+- Engineering data management (SAP MM, PTC Windchill PDM)
+- Sustainable manufacturing research (Digital Product Pass frameworks)
+- CAD design and component development (PTC Creo, AutoCAD, CATIA V5/V6)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+`Python` `MATLAB` `SAP MM` `PTC Creo` `AutoCAD` `CATIA V5/V6` `SolidWorks` `ANSYS FEM` `Power BI` `Excel`
+
+## Currently
+- Researching Digital Product Pass frameworks at TU Berlin
+- Exploring opportunities in engineering, PLM and energy transition
+
+## Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahilya_Bondre-blue)](https://linkedin.com/in/ahilyabondre)
+📧 ahilyabondre01@gmail.com
